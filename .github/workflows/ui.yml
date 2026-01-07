@@ -90,7 +90,7 @@ jobs:
         if: success() && startsWith(matrix.os, 'windows-')
 
       - name: Upload drasyl-ui artifact(s)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: drasyl-ui-${{ matrix.job_name }}
           path: ${{ matrix.path }}
