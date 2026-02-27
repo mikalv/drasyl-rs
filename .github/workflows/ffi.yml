@@ -57,7 +57,7 @@ jobs:
         run: cargo build --verbose --package drasyl-p2p --features ffi --release
 
       - name: Upload FFI artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: libdrasyl-${{ matrix.job_name }}
           path: ${{ matrix.path }}
